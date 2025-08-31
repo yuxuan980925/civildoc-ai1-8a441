@@ -1,7 +1,7 @@
 # 🏗️ CivilDoc AI - AI-Powered Documentation Assistant
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/civildoc-ai)
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/yourusername/civildoc-ai)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yuxuan980925/civildoc-ai1)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/yuxuan980925/civildoc-ai1)
 
 > AI-powered documentation assistant specifically designed for civil engineers and construction professionals.
 
